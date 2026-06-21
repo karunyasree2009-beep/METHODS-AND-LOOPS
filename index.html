@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h4>Codingal</h4>
+    <p>coding foundation</p><br>
+    <p>the process of writing step-by-step instructions that tell a computer how to perform a task</p>
+    <script>
+        var str = "python,javascript,syntax";
+        document.write(str.toUpperCase());
+        document.write("<br>");
+        document.write(str.toLowerCase());
+        document.write("<br>");
+        document.write(str.startsWith('s'));
+        document.write("<br>");
+        var str = "By using programming languages,software,websites and apps that solve specific problems";
+        var patt = new RegExp('programming');
+        var res = patt.test(str);
+        document.write(res);
+    </script>
+    <h4> loop javascript</h4>
+    <p id="demo"></p>
+    <script>
+        var names = ["carrots", "tomato", "apple", "dragonfruit", "beetroot", "ladysfinger"];
+        var text = "";
+        var w;
+        for (w = 0; w < names.length; w++) {
+            text += "#healthy" + names[w] + "<br>";
+        }
+        document.getElementById("demo").innerHTML =text;
+    </script>
+</body>
+</html>
